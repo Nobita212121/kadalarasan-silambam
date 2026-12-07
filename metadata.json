@@ -1,0 +1,6 @@
+{
+  "name": "Kadalarasan Silambam Sports & Martial Arts Academy",
+  "description": "Traditional Indian Silambam martial arts training led by Master Moorthi, Three-time International Silambam Champion with nearly 30 years of experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
